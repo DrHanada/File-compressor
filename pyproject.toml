@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "file-compressor"
+version = "0.1.0"
+description = "画像・Office・PDF・ZIPファイルを圧縮するTkinter GUIツール"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+dependencies = [
+  "Pillow>=10.0",
+  "pikepdf>=9.0",
+]
+
+[tool.setuptools]
+py-modules = ["File_compressor"]
